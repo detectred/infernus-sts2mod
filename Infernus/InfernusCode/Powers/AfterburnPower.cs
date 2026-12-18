@@ -19,16 +19,33 @@ public class AfterburnPower : InfernusPower
     public override async Task AfterPowerAmountChanged(PlayerChoiceContext choiceContext, PowerModel power, decimal amount, Creature? applier,
         CardModel? cardSource)
     {
+        // Applying Ignited also fires this hook before Afterburn is removed.
+        if (power != this || amount <= 0)
+            return;
+
         AfterburnPower burnPower = this;
         Creature owner = burnPower.Owner;
         IgnitedPower? ignitedPower = owner.GetPower<IgnitedPower>();
 
-        if ((ignitedPower != null && ignitedPower.Amount >= 1)||burnPower.Amount > 10)
+        if (ignitedPower != null)
         {
-            await PowerCmd.Apply<IgnitedPower>(choiceContext, owner, amount, null, null);
-            await PowerCmd.Remove(burnPower);
-            
+            if (ignitedPower.Amount >= 1)
+            {
+                await PowerCmd.Apply<IgnitedPower>(choiceContext, owner, amount, null, null);
+                await PowerCmd.Remove(burnPower);  
+               
+            }
+
         }
+        else if (burnPower.Amount >= 10)
+        {
+            await PowerCmd.Apply<IgnitedPower>(choiceContext, owner, burnPower.Amount-9, null, null);
+            await PowerCmd.Remove(burnPower);  
+        }
+       
+          
+        
+        
     }
 
     public override async Task AfterSideTurnStart(

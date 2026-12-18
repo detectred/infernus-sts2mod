@@ -22,7 +22,10 @@ public class IncendiaryRemarks : InfernusRelic
         CardModel? cardSource
     )
     {
-        AfterburnPower? burnPower = await PowerCmd.Apply<AfterburnPower>(choiceContext, target, 1, null, null);
+        if (dealer != Owner.Creature || !props.IsPoweredAttack())
+            return;
+
+        await PowerCmd.Apply<AfterburnPower>(choiceContext, target, 1, dealer, cardSource);
     }
     
 }
