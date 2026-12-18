@@ -2,6 +2,8 @@
 using BaseLib.Utils.NodeFactories;
 using Infernus.InfernusCode.Extensions;
 using Godot;
+using Infernus.InfernusCode.Cards;
+using Infernus.InfernusCode.Relics;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
@@ -24,21 +26,21 @@ public class Infernus : PlaceholderCharacterModel
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>()
+        ModelDb.Card<StrikeInfernus>(),
+        ModelDb.Card<StrikeInfernus>(),
+        ModelDb.Card<StrikeInfernus>(),
+        ModelDb.Card<StrikeInfernus>(),
+        ModelDb.Card<DefendInfernus>(),
+        ModelDb.Card<DefendInfernus>(),
+        ModelDb.Card<DefendInfernus>(),
+        ModelDb.Card<DefendInfernus>(),
+        ModelDb.Card<SearingBlow>(),
+        ModelDb.Card<Lighter>()
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics =>
     [
-        ModelDb.Relic<BurningBlood>()
+        ModelDb.Relic<IncendiaryRemarks>()
     ];
 
     public override CardPoolModel CardPool => ModelDb.CardPool<InfernusCardPool>();
