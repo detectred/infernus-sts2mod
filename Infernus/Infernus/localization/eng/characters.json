@@ -1,0 +1,16 @@
+﻿{
+  "INFERNUS-INFERNUS.aromaPrinciple": "Lore",
+  "INFERNUS-INFERNUS.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+  "INFERNUS-INFERNUS.banter.dead.endTurnPing": "...",
+  "INFERNUS-INFERNUS.cardsModifierDescription": "__ cards will now appear in rewards and shops.",
+  "INFERNUS-INFERNUS.cardsModifierTitle": "__ Cards",
+  "INFERNUS-INFERNUS.description": "Character Selection\nScreen Description",
+  "INFERNUS-INFERNUS.eventDeathPrevention": "Co-op survival line",
+  "INFERNUS-INFERNUS.goldMonologue": "Line spoken when obtaining a large amount of gold",
+  "INFERNUS-INFERNUS.possessiveAdjective": "his/her/its",
+  "INFERNUS-INFERNUS.pronounObject": "him/her/it",
+  "INFERNUS-INFERNUS.pronounPossessive": "his/hers/its",
+  "INFERNUS-INFERNUS.pronounSubject": "he",
+  "INFERNUS-INFERNUS.title": "Infernus",
+  "INFERNUS-INFERNUS.titleObject": "Infernus"
+}
