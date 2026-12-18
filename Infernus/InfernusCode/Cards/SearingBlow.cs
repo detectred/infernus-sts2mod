@@ -24,7 +24,7 @@ public class SearingBlow(): InfernusCard(1, CardType.Attack, CardRarity.Basic, T
 
         int hitCount = cardPlay.Target.HasPower<IgnitedPower>() ? card.DynamicVars.HitCount.IntValue : 1;
         
-        await DamageCmd.Attack(this.DynamicVars.Damage.BaseValue)
+        await DamageCmd.Attack(this.DynamicVars.Damage.BaseValue).WithHitCount(hitCount)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .WithHitFx(VfxCmd.slashPath)
