@@ -37,6 +37,7 @@ public class IgnitedPower : InfernusPower
             if (power.Owner.IsAlive)
             {
                 await PowerCmd.Decrement((PowerModel)power);
+                await Cmd.CustomScaledWait(0.1f, 0.5f);
             }
         }
     }

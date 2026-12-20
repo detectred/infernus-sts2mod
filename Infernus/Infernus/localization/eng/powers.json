@@ -4,5 +4,8 @@
   "INFERNUS-IGNITED_POWER.title": "IgnitedPower",
   "INFERNUS-AFTERBURN_POWER.description": "",
   "INFERNUS-AFTERBURN_POWER.smartDescription": "",
-  "INFERNUS-AFTERBURN_POWER.title": "AfterburnPower"
+  "INFERNUS-AFTERBURN_POWER.title": "AfterburnPower",
+  "INFERNUS-NAPALM_POWER.description": "",
+  "INFERNUS-NAPALM_POWER.smartDescription": "",
+  "INFERNUS-NAPALM_POWER.title": "NapalmPower"
 }
