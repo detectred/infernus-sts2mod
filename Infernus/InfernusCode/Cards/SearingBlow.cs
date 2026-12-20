@@ -11,7 +11,7 @@ namespace Infernus.InfernusCode.Cards;
   
 public class SearingBlow(): InfernusCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new HitCountVar(2)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move)];
 
     protected override void OnUpgrade() => this.DynamicVars.Damage.UpgradeValueBy(4);
 
@@ -22,7 +22,7 @@ public class SearingBlow(): InfernusCard(1, CardType.Attack, CardRarity.Basic, T
         //Make sure there is target
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
 
-        int hitCount = cardPlay.Target.HasPower<IgnitedPower>() ? card.DynamicVars.HitCount.IntValue : 1;
+        int hitCount = cardPlay.Target.HasPower<IgnitedPower>() ? 2 : 1;
         
         await DamageCmd.Attack(this.DynamicVars.Damage.BaseValue).WithHitCount(hitCount)
             .FromCard(this, cardPlay)
