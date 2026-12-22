@@ -1,11 +1,11 @@
 ﻿{
-  "INFERNUS-IGNITED_POWER.description": "",
-  "INFERNUS-IGNITED_POWER.smartDescription": "",
-  "INFERNUS-IGNITED_POWER.title": "IgnitedPower",
-  "INFERNUS-AFTERBURN_POWER.description": "",
-  "INFERNUS-AFTERBURN_POWER.smartDescription": "",
-  "INFERNUS-AFTERBURN_POWER.title": "AfterburnPower",
-  "INFERNUS-NAPALM_POWER.description": "",
-  "INFERNUS-NAPALM_POWER.smartDescription": "",
-  "INFERNUS-NAPALM_POWER.title": "NapalmPower"
+  "INFERNUS-IGNITED_POWER.description": "Ignited creatures take damage at the start of their turn. Each turn, Ignited is reduced by 1.",
+  "INFERNUS-IGNITED_POWER.smartDescription": "Ignited creatures take {Amount} damage at the start of their turn. Each turn, Ignited is reduced by 1.",
+  "INFERNUS-IGNITED_POWER.title": "Ignited",
+  "INFERNUS-AFTERBURN_POWER.description": "Apply [blue]20[/blue] stacks to apply [gold]Ignited[/gold]. Each turn Afterburn is reduced by 1.",
+  "INFERNUS-AFTERBURN_POWER.smartDescription": "Apply [blue]20[/blue] stacks to apply [gold]Ignited[/gold]. Each turn Afterburn is reduced by 1.",
+  "INFERNUS-AFTERBURN_POWER.title": "Afterburn",
+  "INFERNUS-NAPALM_POWER.description": "Next x hits deals additional 50% damage.",
+  "INFERNUS-NAPALM_POWER.smartDescription": "Next [blue]{Amount}[/blue] hits deals additional 50% damage.",
+  "INFERNUS-NAPALM_POWER.title": "Napalm"
 }

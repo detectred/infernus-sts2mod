@@ -1,11 +1,11 @@
 ﻿{
-  "INFERNUS-STRIKE_INFERNUS.description": "",
-  "INFERNUS-STRIKE_INFERNUS.title": "StrikeInfernus",
-  "INFERNUS-DEFEND_INFERNUS.description": "",
-  "INFERNUS-DEFEND_INFERNUS.title": "DefendInfernus",
-  "INFERNUS-SEARING_BLOW.description": "",
-  "INFERNUS-SEARING_BLOW.title": "SearingBlow",
-  "INFERNUS-LIGHTER.description": "",
+  "INFERNUS-STRIKE_INFERNUS.description": "Deal {Damage:diff()} damage.",
+  "INFERNUS-STRIKE_INFERNUS.title": "Strike",
+  "INFERNUS-DEFEND_INFERNUS.description": "Gain {Block:diff()} Block.",
+  "INFERNUS-DEFEND_INFERNUS.title": "Defend",
+  "INFERNUS-SEARING_BLOW.description": "Deal {Damage:diff()} damage. If the enemy is [gold]Ignited[/gold], hits twice.",
+  "INFERNUS-SEARING_BLOW.title": "Searing Blow",
+  "INFERNUS-LIGHTER.description": "Apply {IgnitedPower:diff()} to an enemy.",
   "INFERNUS-LIGHTER.title": "lighter"
   
 }
