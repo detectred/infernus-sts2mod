@@ -6,6 +6,7 @@
   "INFERNUS-SEARING_BLOW.description": "Deal {Damage:diff()} damage. If the enemy is [gold]Ignited[/gold], hits twice.",
   "INFERNUS-SEARING_BLOW.title": "Searing Blow",
   "INFERNUS-LIGHTER.description": "Apply {Afterburn:diff()} [gold]Afterburn[/gold] to an enemy.",
-  "INFERNUS-LIGHTER.title": "lighter"
-  
+  "INFERNUS-LIGHTER.title": "lighter",
+  "INFERNUS-CONCUSSIVE_COMBUSTION.description": "Deal {Damage:diff()} damage and [gold]stun[/gold] all enemies",
+  "INFERNUS-CONCUSSIVE_COMBUSTION.title": "Concussive Combustion"
 }
