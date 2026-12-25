@@ -1,4 +1,5 @@
-﻿using MegaCrit.Sts2.Core.Commands;
+﻿using Infernus.InfernusCode.Powers;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -30,10 +31,6 @@ public class ConcussiveCombustion() : InfernusCard(4, CardType.Attack, CardRarit
         
         AttackCommand attackCommand = await DamageCmd.Attack(this.DynamicVars.Damage.BaseValue )
             .FromCard(this, cardPlay).TargetingAllOpponents(this.CombatState).Execute(choiceContext);
-        foreach (Creature creature in this.CombatState.GetOpponentsOf(this.Owner.Creature)
-                     .Where((Func<Creature, bool>)(c => c != null && c.IsAlive && c.IsEnemy)))
-        {
-            CreatureCmd.Stun(creature);
-        }
+        await PowerCmd.Apply<ConcussiveCombustionPower>(choiceContext, this.Owner.Creature, 2, this.Owner.Creature, this );
     }
 }
